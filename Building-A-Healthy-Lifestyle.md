@@ -1,5 +1,19 @@
-# Laying the Groundwork: Cataloguing your Diet, Sleep, Exercise 
-Before diving into any routine, off the shelf or otherwise, it's important to address the three fundamentals: Diet, Sleep, and Exercise. These will have the biggest impact on skin health as well as the efficacy/necessity of any topicals or supplements. **Without a healthy baseline it's impossible to characterize your specific needs from a new skincare routine. ** 
+# Laying the Groundwork: Diet, Hydration, Sleep, and Exercise 
+Before diving into any routine, off the shelf or otherwise, it's important to address the four fundamentals: Diet, Hydration, Sleep, and Exercise. These will have the biggest impact on skin health as well as the efficacy/necessity of any topicals or supplements. **Without a healthy baseline it's impossible to characterize your specific needs from a new skincare routine.** 
 
 ## Diet
-Perhaps the most influential factor of healthy skin is the food you put into your body 
+Perhaps the most influential factor for healthy skin is the food you put into your body; It's important to eat a well-balanced diet that covers your caloric and nutritional needs. The best way to begin is cataloguing what you already eat for a week or two. Don't worry too much about specific macro/micro nutrients yet- your goal should be to observe general trends/broad issues:
+* Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  Consider tracking your weight daily, measured just after waking and before your first meal. Changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with you weight loss/gain goals?
+* Do you prioritize natural and organic foods over processed foods?
+* Do you frequently consume a range of fruits/veggies?
+
+## Hydration
+Hydration is critical to maintain skin elasticity and texture. 
+
+## Sleep
+
+## Excercise
+
+# References
+1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
+2. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256 
