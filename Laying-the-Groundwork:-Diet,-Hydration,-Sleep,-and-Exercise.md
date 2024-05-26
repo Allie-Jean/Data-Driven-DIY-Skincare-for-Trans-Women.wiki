@@ -1,4 +1,4 @@
-# Laying the Groundwork: Diet, Hydration, Sleep, and Exercise 
+# The Four Fundamentals of a Healthy Lifestyle
 Before diving into any routine, off the shelf or otherwise, it's important to address the four fundamentals: Diet, Hydration, Sleep, and Exercise. These will have the biggest impact on skin health as well as the efficacy/necessity of any topicals or supplements. **Without a healthy baseline it's impossible to characterize your specific needs from a new skincare routine.** 
 
 ## Diet
