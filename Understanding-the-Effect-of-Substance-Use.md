@@ -34,6 +34,7 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 ## Nicotine
 Nicotine of any form poses a significant risk to skin aesthetics and health. The use of nicotine products results in:
 * Excessive [sebum](https://dermnetnz.org/topics/sebum) retention, leading to an increase in blackheads and whiteheads<sup>[6](https://dermnetnz.org/topics/acne-treatment )</sup>
+* Accelerated skin aging by way of vasoconstriction, changes to blood composition, and negative effects on both collagen production<sup>[7](https://doi.org/10.1111/j.0906-6705.2004.00274.x)
 
 ### Cigarettes
 ## Dissociatives
@@ -47,3 +48,4 @@ Nicotine of any form poses a significant risk to skin aesthetics and health. The
 4. Curcio, J. (2021, January 22). Can smoking weed wreck your skin?. InStyle. https://www.instyle.com/beauty/smoking-weed-effects-on-skin 
 5. Reece, A. S., Norman, A., & Hulse, G. K. (2016). Cannabis exposure as an interactive cardiovascular risk factor and accelerant of organismal ageing: A longitudinal study. BMJ Open, 6(11). https://doi.org/10.1136/bmjopen-2016-011891 
 6. Oakley, A. (1999). Acne treatment. DermNet. https://dermnetnz.org/topics/acne-treatment 
+7. Misery L. (2004). Nicotine effects on skin: are they positive or negative?. Experimental dermatology, 13(11), 665–670. https://doi.org/10.1111/j.0906-6705.2004.00274.x
