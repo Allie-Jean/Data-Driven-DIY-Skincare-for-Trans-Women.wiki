@@ -19,7 +19,7 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<
 * Avoid going to bed while stressed or worried. Meditation, journaling, breathing exercises, and a clutter-free environment can all contribute towards the mitigation of racing thoughts keeping you awake.
  
 ## Exercise
-[^bignote]:
+
 # References
 1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
 2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477 
