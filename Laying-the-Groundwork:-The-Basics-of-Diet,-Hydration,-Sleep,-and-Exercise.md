@@ -5,12 +5,12 @@ Before diving into any routine, off the shelf or otherwise, it's important to ad
 The most influential factor for healthy skin is the food you put into your body; it's important to eat a well-balanced diet that covers your caloric and nutritional needs. The best way to begin is by cataloging what you eat for a week or two. Don't worry too much about specific macro/micro nutrients yet- your goal should be to observe general trends/broad issues:
 * Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  
 >[!TIP]
->Consider tracking your weight daily, measured just after waking and before your first meal- changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with your weight loss/gain goals?
+>_Consider tracking your weight daily, measured just after waking and before your first meal- changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with your weight loss/gain goals?_
 * Do you prioritize natural and organic foods over processed foods?
 * Do you frequently consume a range of fruits, veggies, whole grains, low-fat dairy products and lean protein (including beans and other legumes), nuts, seeds, and healthy fats?<sup>[2](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477)</sup>
 
 > [!IMPORTANT]  
-> Don't forget to include cooking oils, condiments, and seasoning in your diet log
+> _**Don't forget to include cooking oils, condiments, and seasoning in your diet log**_
 
 ## Hydration
 Proper hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup> At the very least, try to consume 1-2 tall glasses of water with each meal (to promote digestion<sup>[4](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348)</sup>) and whenever you feel thirsty.
