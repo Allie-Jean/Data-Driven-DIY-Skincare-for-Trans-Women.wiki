@@ -4,14 +4,14 @@ Any amount of alcohol use is sub-optimal for skin health, and the probability of
 Direct effects of alcohol include:
 * Spider veins on face, hands, neck, and chest along with facial flushing with prominent visible capillaries on the face, cheek, earlobes, and nose
 * Hyperpigmentation
-* Changes to fingernails (flattening and/or whitening of nail bed)
+* Changes to fingernails (flattening or whitening of nail bed)
 * Jaundice
 
 Nutritional Impacts include:
 * A significant deficiency of vitamin B1 (thiamine)
 * Less severe, but notable reductions in Vitamin A, B1, B2, B3, B6, C, and Zinc
 
-Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)'
+Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
 
 >[!NOTE]
 >_Trans women may be at a higher risk for developing visible capillaries/spider veins due to elevated oestrogen levels, see: PLACEHOLDER_
@@ -32,8 +32,12 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 > _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present**_
 
 ## Nicotine
+Nicotine of any form poses a significant risk to skin aesthetics and health. The use of nicotine products results in:
+* Excessive sebum retention, leading to an increase in blackheads and whiteheads<sup>[6](https://dermnetnz.org/topics/acne-treatment )</sup>
+
+### Cigarettes
 ## Dissociatives
-## Amphetamines
+## Amphetamine 
 ## Cocaine
 
 # References
@@ -42,3 +46,4 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 3. Sarafian, T. A., Magallanes, J. A., Shau, H., Tashkin, D., & Roth, M. D. (1999). Oxidative stress produced by marijuana smoke. An adverse effect enhanced by cannabinoids. American journal of respiratory cell and molecular biology, 20(6), 1286–1293. https://doi.org/10.1165/ajrcmb.20.6.3424
 4. Curcio, J. (2021, January 22). Can smoking weed wreck your skin?. InStyle. https://www.instyle.com/beauty/smoking-weed-effects-on-skin 
 5. Reece, A. S., Norman, A., & Hulse, G. K. (2016). Cannabis exposure as an interactive cardiovascular risk factor and accelerant of organismal ageing: A longitudinal study. BMJ Open, 6(11). https://doi.org/10.1136/bmjopen-2016-011891 
+6. Oakley, A. (1999). Acne treatment. DermNet. https://dermnetnz.org/topics/acne-treatment 
