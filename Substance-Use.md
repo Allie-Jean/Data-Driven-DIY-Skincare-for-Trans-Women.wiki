@@ -28,6 +28,8 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 * Formation of wrinkles around mouth
 * Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 * Darkening of eye sockets<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup> 
+> [!IMPORTANT]  
+> _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present**_
 
 ## Nicotine
 ## Dissociatives
