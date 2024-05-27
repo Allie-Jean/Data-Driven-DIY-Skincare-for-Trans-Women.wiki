@@ -11,6 +11,7 @@ Nutritional Impacts include
 * A significant deficiency of vitamin B1 (thiamine)
 * Less severe, but notable reductions in Vitamin A, B1, B2, B3, B6, C, and Zinc
 
+Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
 
 ## Cocaine
 ## Amphetamines
