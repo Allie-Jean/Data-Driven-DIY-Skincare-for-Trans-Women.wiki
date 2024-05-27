@@ -40,7 +40,7 @@ Habitual smoking of cigarettes leads to a multitude of well-documented effects o
 * Reduced vitamin A levels and skin moisture
 
 **Resultant aesthetic issues:**
-* Premature aging (The skin of a 40-year-old smoker resembles the skin of a 70-year-old nonsmoker)
+* Premature aging (The skin of a 40-year-old smoker resembles that of a 70-year-old nonsmoker)
 * Facial wrinkles and fine lines
 * Uneven skin tone, development of a gray-yellow tint
 * Baggy eyelids
