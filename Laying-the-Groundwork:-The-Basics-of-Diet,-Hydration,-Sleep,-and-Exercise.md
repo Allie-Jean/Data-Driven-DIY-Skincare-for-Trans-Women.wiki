@@ -1,9 +1,9 @@
 # The Four Fundamentals of a Healthy Lifestyle
-Before diving into any routine, off the shelf or otherwise, it's important to address the four fundamentals: Diet, Hydration, Sleep, and Exercise. These will have the biggest impact on skin health as well as the efficacy/necessity of any topicals or supplements. **Without a healthy baseline it's impossible to characterize your specific needs from a new skincare routine.** 
+Before diving into any routine, off the shelf or otherwise, it's important to address the four fundamentals: Diet, Hydration, Sleep, and Exercise. These have the biggest impact on skin health and the efficacy/necessity of any topicals or supplements. **Without a healthy baseline it's impossible to characterize your specific needs from a new skincare routine.** 
 
 ## Diet
-Perhaps the most influential factor for healthy skin is the food you put into your body; it's important to eat a well-balanced diet that covers your caloric and nutritional needs. The best way to begin is by cataloguing what you already eat for a week or two. Don't worry too much about specific macro/micro nutrients yet- your goal should be to observe general trends/broad issues:
-* Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  Consider tracking your weight daily, measured just after waking and before your first meal- changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with you weight loss/gain goals?
+The most influential factor for healthy skin is the food you put into your body; it's important to eat a well-balanced diet that covers your caloric and nutritional needs. The best way to begin is by cataloging what you eat for a week or two. Don't worry too much about specific macro/micro nutrients yet- your goal should be to observe general trends/broad issues:
+* Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  Consider tracking your weight daily, measured just after waking and before your first meal- changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with your weight loss/gain goals?
 * Do you prioritize natural and organic foods over processed foods?
 * Do you frequently consume a range of fruits, veggies, whole grains, low-fat dairy products and lean protein (including beans and other legumes), nuts, seeds, and healthy fats?<sup>[2](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477)</sup>
 
@@ -15,7 +15,7 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<
 * Create a schedule- try to stick to the same bedtime most nights and limit yourself to 8 hours of sleep at maximum.
 * Keep your room cool, dark, quiet, and free from blue light in the hours leading up to your bedtime. Consider leaving your phone/computer in an adjacent room no less than 30 minutes before you attempt to sleep.
 * Avoid daytime naps, when possible.
-* Incorporate some level of physical activity in your daily routine. 
+* Incorporate some level of physical activity into your daily routine. 
 * Avoid going to bed while stressed or worried. Meditation, journaling, breathing exercises, and a clutter-free environment can all contribute towards the mitigation of racing thoughts keeping you awake.
  
 ## Exercise
@@ -23,7 +23,7 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<
 # References
 1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
 2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477 
-3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256 
-4. Picco, M. F. (2022, May 25). Water after meals: Does it disturb digestion?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348 
-5. Olson, E. J. (2023, February 21). How many hours of sleep do you need?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898 
+3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256 
+4. Picco, M. F. (2022, May 25). Water after meals: Does it disturb digestion? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348 
+5. Olson, E. J. (2023, February 21). How many hours of sleep do you need? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898 
 6. Mayo Foundation for Medical Education and Research. (2022, May 7). 6 steps to better sleep. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep/art-20048379 
