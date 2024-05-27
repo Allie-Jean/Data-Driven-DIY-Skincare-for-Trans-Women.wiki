@@ -63,6 +63,10 @@ Additionally, smokers tend to suffer from acne as well as other inflammatory ski
 
 ## Cocaine
 
+## Amphetamine and Methamphetamine
+
+## Ketamine and Nitrous Oxide
+ 
 
 # References
 1. Yang, A., Baquiran, J., Kardell, W., & Fisher, K. (2019, April). Cutaneous effects of drugs of abuse. DermNet. https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse 
