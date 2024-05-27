@@ -46,7 +46,10 @@ Habitual smoking of cigarettes leads to a multitude of well-documented effects o
 * Baggy eyelids
 * Loose skin around the jawline 
 * Visible broken capillaries and spider veins
+* Chronic dry skin
+* Poor wound healing
 
+Additionally, smokers tend to suffer from acne as well as other inflammatory skin conditions much more severely as compared to non-smokers.
 
 >[!WARNING] 
 > **It is a common misconception that oral, topical, or vaped nicotine products provide a wholly safe alternative to cigarettes, when in fact nicotine in any form poses a significant risk to skin aesthetics and health. The use of nicotine products results in:**
