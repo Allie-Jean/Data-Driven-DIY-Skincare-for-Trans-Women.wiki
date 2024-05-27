@@ -1,10 +1,8 @@
-## Caffeine
-
 ## Alcohol<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>
 Any amount of alcohol use is sub-optimal for skin health, and the probability of severe damage and long-term health risks are especially elevated with the consumption of more than two [standard drinks](https://www.niaaa.nih.gov/alcohols-effects-health/overview-alcohol-consumption/what-standard-drink) per night or habitual binges. Like many drugs, alcohol affects the skin both directly and by inducing specific nutritional deficiencies.
 
 Direct effects of alcohol include:
-* [Spider veins](https://dermnetnz.org/topics/spider-telangiectasis) on face, hands, neck, and chest along with facial flushing with prominent [visible capillaries](https://dermnetnz.org/topics/telangiectasia) on the face, cheek, earlobes, and nose
+* Spider veins on face, hands, neck, and chest along with facial flushing with prominent visible capillaries on the face, cheek, earlobes, and nose
 * Hyperpigmentation
 * Changes to fingernails (flattening and/or whitening of nail bed)
 * Jaundice
@@ -14,7 +12,10 @@ Nutritional Impacts include:
 * Less severe, but notable reductions in Vitamin A, B1, B2, B3, B6, C, and Zinc
 
 Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
+
 ## Marijuana
+Cannabis use prevents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco. 
+
 ## Nicotine
 ## Dissociatives
 ## Amphetamines
