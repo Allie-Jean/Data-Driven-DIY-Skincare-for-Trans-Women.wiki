@@ -8,11 +8,12 @@ Perhaps the most influential factor for healthy skin is the food you put into yo
 * Do you frequently consume a range of fruits, veggies, whole grains, low-fat dairy products and lean protein (including beans and other legumes), nuts, seeds, and healthy fats?<sup>[2](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477)</sup>
 
 ## Hydration
-Hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
+Proper hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
 
 ## Sleep
 Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.sup>[4](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
-## Excercise
+
+## Exercise
 
 # References
 1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
