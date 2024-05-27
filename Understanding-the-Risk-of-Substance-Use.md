@@ -45,7 +45,7 @@ Habitual smoking of cigarettes leads to a multitude of well-documented effects o
 * Uneven skin tone, development of a gray-yellow tint
 * Baggy eyelids
 * Loose skin around the jawline 
-* Visible broken capillaries and spider veins
+* Prominent broken capillaries and spider veins
 * Chronic dry skin
 * Poor wound healing
 
