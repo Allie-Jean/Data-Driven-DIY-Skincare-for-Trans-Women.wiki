@@ -7,7 +7,7 @@ Direct effects of alcohol include:
 * Changes to fingernails (flattening and/or whitening of nail bed)
 * Jaundice
 
-Nutritional Impacts include
+Nutritional Impacts include:
 * A significant deficiency of vitamin B1 (thiamine)
 * Less severe, but notable reductions in Vitamin A, B1, B2, B3, B6, C, and Zinc
 
