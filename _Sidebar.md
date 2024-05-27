@@ -1,4 +1,4 @@
 # Table Of Contents
 ## Level 0
-* [Laying The Groundwork] (https://github.com/Allie-Jean/Data-Driven-DIY-Skincare-for-Trans-Women/wiki/Laying-the-Groundwork:-The-Basics-of-Diet,-Hydration,-Sleep,-and-Exercise)
+* [Laying The Groundwork](https://github.com/Allie-Jean/Data-Driven-DIY-Skincare-for-Trans-Women/wiki/Laying-the-Groundwork:-The-Basics-of-Diet,-Hydration,-Sleep,-and-Exercise)
 
