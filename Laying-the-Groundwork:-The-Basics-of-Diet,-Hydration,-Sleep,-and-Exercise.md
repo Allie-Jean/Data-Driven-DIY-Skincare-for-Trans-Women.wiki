@@ -20,10 +20,11 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<
  
 ## Exercise
 
-# References
-1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
-2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477 
-3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256 
-4. Picco, M. F. (2022, May 25). Water after meals: Does it disturb digestion? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348 
-5. Olson, E. J. (2023, February 21). How many hours of sleep do you need? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898 
-6. Mayo Foundation for Medical Education and Research. (2022, May 7). 6 steps to better sleep. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep/art-20048379 
+***
+**References**
+1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/
+2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477
+3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256
+4. Picco, M. F. (2022, May 25). Water after meals: Does it disturb digestion? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348
+5. Olson, E. J. (2023, February 21). How many hours of sleep do you need? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898
+6. Mayo Foundation for Medical Education and Research. (2022, May 7). 6 steps to better sleep. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep/art-20048379
