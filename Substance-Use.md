@@ -14,7 +14,7 @@ Nutritional Impacts include:
 Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
 
 ## Marijuana
-Cannabis use prevents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup.[2](https://doi.org/10.1056/NEJM198802113180603)</sup>
+Cannabis use prevents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup>[2](https://doi.org/10.1056/NEJM198802113180603)</sup> 
 
 ## Nicotine
 ## Dissociatives
