@@ -29,7 +29,7 @@ Cannabis use presents the most danger when smoked - the combustion of marijuana 
 * Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 * Darkening of eye sockets<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup> 
 > [!IMPORTANT]  
-> _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present**_
+> _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present.**_
 
 ## Cigarettes<sup>[6](https://dermnetnz.org/topics/smoking-and-its-effects-on-the-skin)</sup>
 Habitual smoking of cigarettes leads to a multitude of well-documented effects on skin, hair, and nails by way of many complex mechanisms.
@@ -56,6 +56,9 @@ Habitual smoking of cigarettes leads to a multitude of well-documented effects o
 
 >[!NOTE]
 >_Trans women may be at a higher risk for developing visible capillaries/spider veins due to elevated oestrogen levels, see: PLACEHOLDER_
+
+## Cocaine
+
 
 # References
 1. Yang, A., Baquiran, J., Kardell, W., & Fisher, K. (2019, April). Cutaneous effects of drugs of abuse. DermNet. https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse 
