@@ -8,10 +8,10 @@ Perhaps the most influential factor for healthy skin is the food you put into yo
 * Do you frequently consume a range of fruits, veggies, whole grains, low-fat dairy products and lean protein (including beans and other legumes), nuts, seeds, and healthy fats?<sup>[2](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477)</sup>
 
 ## Hydration
-Proper hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
+Proper hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup> At the very least, try to consume 1-2 tall glasses of water with each meal (to promote digestion<sup>[4](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348)</sup>, along with whenever you feel thirsty.
 
 ## Sleep
-Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.sup>[4](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
+Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<sup>[5](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
 
 ## Exercise
 
@@ -19,4 +19,5 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.s
 1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/ 
 2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477 
 3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256 
-4. Olson, E. J. (2023, February 21). How many hours of sleep do you need?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898 
+4. Picco, M. F. (2022, May 25). Water after meals: Does it disturb digestion?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348 
+5. Olson, E. J. (2023, February 21). How many hours of sleep do you need?. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/how-many-hours-of-sleep-are-enough/faq-20057898 
