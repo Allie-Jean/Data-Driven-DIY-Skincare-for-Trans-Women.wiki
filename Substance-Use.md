@@ -22,6 +22,7 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 * Decreased skin elasticity
 * Long-term reduction of blood flow to the skin
 * Damage to DNA
+* Formation of wrinkles around mouth
 * Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 * Darkening of eye sockets<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup> 
 
