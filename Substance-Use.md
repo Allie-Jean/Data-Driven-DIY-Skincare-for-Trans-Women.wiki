@@ -14,7 +14,7 @@ Nutritional Impacts include:
 Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
 
 ## Marijuana
-Cannabis use presents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup>[2](https://doi.org/10.1056/NEJM198802113180603)</sup> Additionally, the high levels of free radicals produced when smoking induces significant oxidative stress, a decrease of glutathione levels, and an increase in the rate of cell death.<sup>[3](https://doi.org/10.1165/ajrcmb.20.6.3424)</sup>
+Cannabis use presents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup>[2](https://doi.org/10.1056/NEJM198802113180603)</sup> Additionally, the high levels of free radicals produced when smoking induces significant oxidative stress, a decrease in glutathione levels, and an increase in the rate of cell death.<sup>[3](https://doi.org/10.1165/ajrcmb.20.6.3424)</sup>
 
 This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-skin)</sup>
 * Destruction of existing collagen
@@ -24,8 +24,6 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 * Damage to DNA
 * Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 * Darkening of eye sockets<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup> 
-
-
 
 ## Nicotine
 ## Dissociatives
