@@ -25,11 +25,11 @@ Cannabis use presents the most danger when smoked - the combustion of marijuana 
 * Decreased skin elasticity
 * Long-term reduction of blood flow to the skin
 * Damage to DNA
-* Formation of wrinkles around mouth
+* Formation of wrinkles around the mouth
 * Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 * Darkening of eye sockets<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup> 
 > [!IMPORTANT]  
-> _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present.**_
+> _**While the consumption of cannabis via oral and combustion-free alternatives is far preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present.**_
 
 ## Cigarettes<sup>[6](https://dermnetnz.org/topics/smoking-and-its-effects-on-the-skin)</sup>
 Habitual smoking of cigarettes leads to a multitude of well-documented effects on skin, hair, and nails by way of many complex mechanisms.
