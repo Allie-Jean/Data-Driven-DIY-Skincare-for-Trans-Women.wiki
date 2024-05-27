@@ -38,6 +38,7 @@ Habitual smoking of cigarettes leads to a multitude of well-documented effects o
 * Significant oxidative stress and vasoconstriction, resulting in a lack of blood flow to the skin
 * Induction of Metallo-Proteinase MMP-1, an enzyme that specifically degrades collagen.
 * Reduced vitamin A levels and skin moisture
+* Damage to DNA
 
 **Resultant aesthetic issues:**
 * Premature aging (The skin of a 40-year-old smoker resembles that of a 70-year-old nonsmoker)
