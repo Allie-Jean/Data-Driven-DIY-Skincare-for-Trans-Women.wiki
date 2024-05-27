@@ -33,7 +33,7 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 
 ## Nicotine
 Nicotine of any form poses a significant risk to skin aesthetics and health. The use of nicotine products results in:
-* Excessive sebum retention, leading to an increase in blackheads and whiteheads<sup>[6](https://dermnetnz.org/topics/acne-treatment )</sup>
+* Excessive [sebum](https://dermnetnz.org/topics/sebum) retention, leading to an increase in blackheads and whiteheads<sup>[6](https://dermnetnz.org/topics/acne-treatment )</sup>
 
 ### Cigarettes
 ## Dissociatives
