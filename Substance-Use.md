@@ -14,7 +14,17 @@ Nutritional Impacts include:
 Alcohol also contributes to a worsening of [psoriasis](https://dermnetnz.org/topics/psoriasis), [rosacea](https://dermnetnz.org/topics/rosacea), [seborrhoeic dermatitis](https://dermnetnz.org/topics/seborrhoeic-dermatitis), and [discoid eczema](https://dermnetnz.org/topics/discoid-eczema)
 
 ## Marijuana
-Cannabis use prevents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup>[2](https://doi.org/10.1056/NEJM198802113180603)</sup> Additionally, the high levels of free radicals produced when smoking results in significant oxidative stress, decrease of glutathione levels, and increase in the rate of cell death.<sup>[3](https://doi.org/10.1165/ajrcmb.20.6.3424)</sup>
+Cannabis use presents the most danger when smoked - the combustion of marijuana results in five times as much carbon dioxide present in blood and three times as much tar retained in the respiratory system as smoking the equivalent amount of tobacco.<sup>[2](https://doi.org/10.1056/NEJM198802113180603)</sup> Additionally, the high levels of free radicals produced when smoking results in significant oxidative stress, decrease of glutathione levels, and an increase in the rate of cell death.<sup>[3](https://doi.org/10.1165/ajrcmb.20.6.3424)</sup>
+
+This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-skin)</sup>
+* Destruction of existing collagen
+* Disruption to the production of new collagen
+* Decreased skin elasticity
+* Long-term reduction of blood flow to the skin
+* Damage to DNA
+
+
+
 
 ## Nicotine
 ## Dissociatives
@@ -25,5 +35,5 @@ Cannabis use prevents the most danger when smoked - the combustion of marijuana 
 1. Yang, A., Baquiran, J., Kardell, W., & Fisher, K. (2019, April). Cutaneous effects of drugs of abuse. DermNet. https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse 
 2. Wu, T. C., Tashkin, D. P., Djahed, B., & Rose, J. E. (1988). Pulmonary hazards of smoking marijuana as compared with tobacco. The New England journal of medicine, 318(6), 347–351. https://doi.org/10.1056/NEJM198802113180603
 3. Sarafian, T. A., Magallanes, J. A., Shau, H., Tashkin, D., & Roth, M. D. (1999). Oxidative stress produced by marijuana smoke. An adverse effect enhanced by cannabinoids. American journal of respiratory cell and molecular biology, 20(6), 1286–1293. https://doi.org/10.1165/ajrcmb.20.6.3424
-
+4. Curcio, J. (2021, January 22). Can smoking weed wreck your skin?. InStyle. https://www.instyle.com/beauty/smoking-weed-effects-on-skin 
 
