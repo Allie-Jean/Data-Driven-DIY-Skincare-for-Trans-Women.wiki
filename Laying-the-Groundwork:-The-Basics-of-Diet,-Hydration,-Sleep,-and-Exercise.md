@@ -24,7 +24,7 @@ Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<
 ## Exercise
 
 
-###  **References**
+#  **References**
 1. NHS. (2023, April 17). Understanding calories. NHS. https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/
 2. Mayo Foundation for Medical Education and Research. (2023, November 21). Nutrition and healthy eating healthy diets. Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477
 3. Mayo Foundation for Medical Education and Research. (2022b, October 12). How much water do you need to stay healthy? Mayo Clinic. https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256
