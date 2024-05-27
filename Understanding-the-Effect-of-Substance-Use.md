@@ -31,12 +31,12 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 > [!IMPORTANT]  
 > _**While the consumption of cannabis via oral and combustion-free alternatives is certainly preferable to smoking, little data exists to support specific comparative benefits on skin health. The negative effects of systemic vasoconstriction (by way of a reduction in nitric oxide<sup>[1](https://dermnetnz.org/topics/cutaneous-effects-of-drugs-of-abuse)</sup>) as it pertains to aging and premature cell death are still present**_
 
-## Cigarettes
+## Cigarettes<sup>[6](https://dermnetnz.org/topics/smoking-and-its-effects-on-the-skin)</sup>
 >[!WARNING] 
 > **It is a common misconception that oral, topical, or vaped nicotine products provide a wholly safe alternative to cigarettes, when in fact nicotine in any form poses a significant risk to skin aesthetics and health. The use of nicotine products results in:**
->* **Excessive [sebum](https://dermnetnz.org/topics/sebum) retention, leading to an increase in blackheads and whiteheads<sup>[6](https://dermnetnz.org/topics/acne-treatment )</sup>**
+>* **Excessive [sebum](https://dermnetnz.org/topics/sebum) retention, leading to an increase in blackheads and whiteheads<sup>[7](https://dermnetnz.org/topics/acne-treatment )</sup>**
 >* **Slowing of wound healing**
->* **Accelerated skin aging by way of vasoconstriction, changes to blood composition, and negative effects on both collagen and keratin<sup>[7](https://doi.org/10.1111/j.0906-6705.2004.00274.x)**
+>* **Accelerated skin aging by way of vasoconstriction, changes to blood composition, and negative effects on both collagen and keratin<sup>[8](https://doi.org/10.1111/j.0906-6705.2004.00274.x)**
 
 ## Dissociatives
 ## Amphetamine 
@@ -48,5 +48,6 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 3. Sarafian, T. A., Magallanes, J. A., Shau, H., Tashkin, D., & Roth, M. D. (1999). Oxidative stress produced by marijuana smoke. An adverse effect enhanced by cannabinoids. American journal of respiratory cell and molecular biology, 20(6), 1286–1293. https://doi.org/10.1165/ajrcmb.20.6.3424
 4. Curcio, J. (2021, January 22). Can smoking weed wreck your skin?. InStyle. https://www.instyle.com/beauty/smoking-weed-effects-on-skin 
 5. Reece, A. S., Norman, A., & Hulse, G. K. (2016). Cannabis exposure as an interactive cardiovascular risk factor and accelerant of organismal ageing: A longitudinal study. BMJ Open, 6(11). https://doi.org/10.1136/bmjopen-2016-011891 
-6. Oakley, A. (1999). Acne treatment. DermNet. https://dermnetnz.org/topics/acne-treatment 
-7. Misery L. (2004). Nicotine effects on skin: are they positive or negative?. Experimental dermatology, 13(11), 665–670. https://doi.org/10.1111/j.0906-6705.2004.00274.x
+6. Simpkin, S. (2010). Smoking and its effects on the skin. DermNet. https://dermnetnz.org/topics/smoking-and-its-effects-on-the-skin 
+7. Oakley, A. (1999). Acne treatment. DermNet. https://dermnetnz.org/topics/acne-treatment 
+8. Misery L. (2004). Nicotine effects on skin: are they positive or negative?. Experimental dermatology, 13(11), 665–670. https://doi.org/10.1111/j.0906-6705.2004.00274.x
