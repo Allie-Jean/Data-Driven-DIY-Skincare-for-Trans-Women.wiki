@@ -22,7 +22,7 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 * Decreased skin elasticity
 * Long-term reduction of blood flow to the skin
 * Damage to DNA
-
+* Premature aging<sup>[5](https://doi.org/10.1136/bmjopen-2016-011891)</sup>
 
 
 
@@ -36,4 +36,4 @@ This leads to:<sup>[4](https://www.instyle.com/beauty/smoking-weed-effects-on-sk
 2. Wu, T. C., Tashkin, D. P., Djahed, B., & Rose, J. E. (1988). Pulmonary hazards of smoking marijuana as compared with tobacco. The New England journal of medicine, 318(6), 347–351. https://doi.org/10.1056/NEJM198802113180603
 3. Sarafian, T. A., Magallanes, J. A., Shau, H., Tashkin, D., & Roth, M. D. (1999). Oxidative stress produced by marijuana smoke. An adverse effect enhanced by cannabinoids. American journal of respiratory cell and molecular biology, 20(6), 1286–1293. https://doi.org/10.1165/ajrcmb.20.6.3424
 4. Curcio, J. (2021, January 22). Can smoking weed wreck your skin?. InStyle. https://www.instyle.com/beauty/smoking-weed-effects-on-skin 
-
+5. Reece, A. S., Norman, A., & Hulse, G. K. (2016). Cannabis exposure as an interactive cardiovascular risk factor and accelerant of organismal ageing: A longitudinal study. BMJ Open, 6(11). https://doi.org/10.1136/bmjopen-2016-011891 
