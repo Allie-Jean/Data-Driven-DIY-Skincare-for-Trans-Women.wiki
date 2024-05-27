@@ -3,7 +3,7 @@ Before diving into any routine, off the shelf or otherwise, it's important to ad
 
 ## Diet
 Perhaps the most influential factor for healthy skin is the food you put into your body; it's important to eat a well-balanced diet that covers your caloric and nutritional needs. The best way to begin is by cataloguing what you already eat for a week or two. Don't worry too much about specific macro/micro nutrients yet- your goal should be to observe general trends/broad issues:
-* Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  Consider tracking your weight daily, measured just after waking and before your first meal. Changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with you weight loss/gain goals?
+* Are you getting enough calories every day? The average woman needs around 2,000kcal a day to maintain her current weight, but this varies with a multitude of factors.<sup>[1](https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/understanding-calories/)</sup>  Consider tracking your weight daily, measured just after waking and before your first meal- changes over time will tell you if you're eating at a caloric deficit, maintenance, or surplus for your specific needs. Does this align with you weight loss/gain goals?
 * Do you prioritize natural and organic foods over processed foods?
 * Do you frequently consume a range of fruits, veggies, whole grains, low-fat dairy products and lean protein (including beans and other legumes), nuts, seeds, and healthy fats?<sup>[2](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/basics/healthy-diets/hlv-20049477)</sup>
 
@@ -11,7 +11,13 @@ Perhaps the most influential factor for healthy skin is the food you put into yo
 Proper hydration is critical to maintain skin elasticity and texture. Women should aim to consume around 11.5 cups (2.7 liters) of fluid daily. You'll know you're meeting your fluid intake need when you rarely feel thirst and your urine is colorless or a light yellow.<sup>[3](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup> At the very least, try to consume 1-2 tall glasses of water with each meal (to promote digestion<sup>[4](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/digestion/faq-20058348)</sup>) and whenever you feel thirsty.
 
 ## Sleep
-Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<sup>[5](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup>
+Adults need roughly 7 hours or more of quality, uninterrupted sleep each night.<sup>[5](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256)</sup> If you struggle to get enough sleep, or don't feel rested in the morning, try the following tips:
+* Create a schedule- try to stick to the same bedtime most nights, and limit yourself to 8 hours of sleep at maximum.
+* Keep your room cool, dark, quiet, and free from blue light in the hours leading up to your bedtime. Consider leaving your phone/computer in an adjacent room no less than 30 minutes before you attempt to sleep.
+* Incorporate some level of physical activity in your daily routine.
+ 
+
+
 
 ## Exercise
 
